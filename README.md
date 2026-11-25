@@ -1,3 +1,5 @@
+![ForgeHub Blog Related Products AI](assets/banner-1544x500.png)
+
 # ForgeHub Blog Related Products AI
 
 [![License](https://img.shields.io/badge/License-GPL%20v2%2B-blue.svg)](https://www.gnu.org/licenses/gpl-2.0.html)
