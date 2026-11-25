@@ -1,0 +1,166 @@
+/* ForgeHub Blog Related Products AI - Admin & Meta Box Styles */
+.wpfh-brp-admin-wrap .wpfh-brp-card {
+	background: #ffffff;
+	border: 1px solid #dcdcde;
+	border-radius: 8px;
+	padding: 16px 20px;
+	margin: 16px 0;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.wpfh-brp-admin-wrap .wpfh-brp-card h2 {
+	margin-top: 0;
+	padding-bottom: 8px;
+	border-bottom: 1px solid #f0f0f1;
+}
+
+.wpfh-brp-shortcode-bar {
+	background: #f0f6fc;
+	border: 1px solid #c3dafe;
+	border-radius: 6px;
+	padding: 10px 14px;
+	margin: 12px 0;
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px;
+	color: #1e293b;
+}
+
+.wpfh-brp-meta-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+	gap: 14px;
+	margin-bottom: 14px;
+}
+
+.wpfh-brp-meta-field label {
+	display: block;
+	margin-bottom: 4px;
+}
+
+.wpfh-brp-section-box {
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-radius: 6px;
+	padding: 12px 14px;
+	margin-bottom: 12px;
+}
+
+.wpfh-brp-section-box h4 {
+	margin: 0 0 6px;
+}
+
+.wpfh-brp-picker-controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin: 10px 0;
+}
+
+.wpfh-brp-selected-list {
+	list-style: none;
+	margin: 8px 0 0;
+	padding: 0;
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.wpfh-brp-chip {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: #ffffff;
+	border: 1px solid #cbd5e1;
+	border-radius: 6px;
+	padding: 6px 10px;
+}
+
+.wpfh-brp-chip-label {
+	font-weight: 600;
+	color: #0f172a;
+}
+
+.wpfh-brp-chip-actions {
+	display: flex;
+	gap: 8px;
+}
+
+.wpfh-brp-chip-actions .wpfh-brp-remove {
+	color: #b91c1c;
+}
+
+.wpfh-brp-ai-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-bottom: 8px;
+}
+
+.wpfh-brp-ai-buttons {
+	display: flex;
+	gap: 8px;
+}
+
+.wpfh-brp-status,
+.wpfh-brp-inline-status {
+	font-weight: 600;
+	margin-left: 8px;
+}
+
+.wpfh-brp-status-ok {
+	color: #166534;
+}
+
+.wpfh-brp-status-err {
+	color: #b91c1c;
+}
+
+.wpfh-brp-ai-list {
+	margin: 8px 0 0;
+	padding-left: 18px;
+}
+
+.wpfh-brp-ai-list li {
+	margin-bottom: 6px;
+}
+
+.wpfh-brp-ai-reason {
+	color: #475569;
+}
+
+.wpfh-brp-bulk-progress {
+	margin-top: 12px;
+}
+
+.wpfh-brp-progress-bar {
+	width: 100%;
+	height: 12px;
+	background: #e2e8f0;
+	border-radius: 999px;
+	overflow: hidden;
+	margin-bottom: 8px;
+}
+
+.wpfh-brp-progress-bar span {
+	display: block;
+	height: 100%;
+	background: #0284c7;
+	transition: width 0.2s ease;
+}
+
+.wpfh-brp-bulk-log {
+	max-height: 220px;
+	overflow-y: auto;
+	background: #f8fafc;
+	border: 1px solid #e2e8f0;
+	border-radius: 6px;
+	padding: 8px 12px;
+	list-style: none;
+	margin: 6px 0 0;
+	font-size: 12px;
+}
