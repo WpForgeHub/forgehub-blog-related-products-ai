@@ -41,12 +41,28 @@
 
 ---
 
+## 📸 Admin Preview
+
+<p align="center">
+  <img src="assets/screenshot-1.png" alt="ForgeHub Blog Related Products AI WordPress Admin Settings" width="100%" />
+</p>
+
+---
+
 ## Installation
 
 1. Upload the `forgehub-blog-related-products-ai` folder to `/wp-content/plugins/`.
 2. Activate the plugin in **Plugins**.
 3. Go to **Settings > Related Products AI** to configure design and optional BYOK AI keys.
 4. Place `[forgehub_related_products]` in your blog sidebar or post template.
+
+---
+
+## 🔗 Links & Resources
+
+- **Plugin Page:** [https://wpforgehub.com/product/blog-related-products-ai/](https://wpforgehub.com/product/blog-related-products-ai/)
+- **Documentation & Help:** [wpforgehub.com/docs](https://wpforgehub.com/docs/)
+- **More Free WordPress Plugins:** [wpforgehub.com](https://wpforgehub.com/#products)
 
 ---
 
